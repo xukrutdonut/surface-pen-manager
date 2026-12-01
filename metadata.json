@@ -1,0 +1,12 @@
+{
+  "description": "Surface Pen Manager - Control y configuración del Surface Pen",
+  "name": "Surface Pen Manager",
+  "shell-version": [
+    "45",
+    "46"
+  ],
+  "uuid": "surface-pen-manager@arkantu.local",
+  "version": 1,
+  "url": "https://github.com/arkantu/surface-pen-manager",
+  "settings-schema": "org.gnome.shell.extensions.surface-pen-manager"
+}
